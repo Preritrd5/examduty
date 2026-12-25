@@ -78,3 +78,7 @@ npm run build
 
 Designed and developed for the **Sapthagiri NPS University Examination Cell Portal**.
 Copyright © 2026 Sapthagiri NPS University. All rights reserved.
+
+## Project case study
+
+For additional project context, see the [InvigilateOS (ExamDuty) case study](https://preritrd.vercel.app/projects/examduty) in Prerit R Deyagond's developer portfolio.
